@@ -19,7 +19,7 @@
 </a>
 &nbsp;&nbsp;
 <a href="https://cyberwarfare.live/product/red-team-analyst-crta/" target="_blank" rel="noopener noreferrer">
-    <img src="https://cyberwarfare.live/wp-content/uploads/2023/05/CRTA.png" width=12%>
+    <img src="https://certdb.cyberpath-hq.com/assets/CRTA.BYRDt_5A_Z1K5v5D.webp" width=12%>
 </a>
 
 <h3> :mag_right: &nbsp;GitHub Statistics </h3>
